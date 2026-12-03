@@ -46,7 +46,7 @@ export default function FAQPage() {
       <Header />
       <main className="mx-auto w-full max-w-3xl flex-1 p-4 sm:p-8">
         <Link
-          href="/support"
+          href="/"
           className="text-sm font-semibold text-[#8c1230] hover:underline"
         >
           ← Back to Customer Support
@@ -73,13 +73,6 @@ export default function FAQPage() {
               </details>
             ))}
           </div>
-        </section>
-
-        <section className="mt-6 rounded-xl bg-[#8c1230] px-6 py-6 text-center text-white shadow-sm">
-          <p className="text-lg font-bold">Didn&apos;t find your answer?</p>
-          <Link href="/support" className="mt-1 inline-block underline">
-            Contact us
-          </Link>
         </section>
       </main>
     </div>
